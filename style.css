@@ -1,0 +1,127 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 100px; 
+    text-align: center; 
+    background-color: #ecf3ff; 
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    padding: 100px;
+    border-radius: 90px;
+    box-shadow: 5px 5px 7px rgba(199, 108, 233, 0.1);
+    box-sizing: border-box;
+}
+
+.form-group {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="number"] { 
+    padding: 10px; 
+    font-size: 16px; 
+    width: 150px; 
+    text-align: center; 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="file"] {
+    font-size: 16px;
+    margin-top: 15px;
+    max-width: 100%;
+}
+
+button {
+    background: linear-gradient(90deg,#466497,#70497c); 
+    color: white;
+    border: none;
+    padding: 17px 25px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    width: 50%;
+    margin-top: 40px;
+    transition: background 0.2s, transform 0.2s;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #0a0a11;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #57659a8c;
+}
+
+/* تنسيق النص التلقائي للنتيجة عند ظهورها */
+#result { 
+    margin-top: 25px; 
+    font-size: 18px; 
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #e9ecef;
+    word-wrap: break-word;
+}
+
+/* تنسيق مكان الشعار الداخلي ليصبح في الأعلى تماماً */
+.logo-inside {
+    margin-top: -120px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* حجم الشعار */
+.app-logo-small {
+    max-width: 250px; 
+    height: auto;
+    object-fit: contain;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+/* 📱 تعديل الحجم تلقائياً عند فتح الموقع من الجوال */
+@media (max-width: 768px) {
+    body {
+        margin: 20px 10px; 
+    }
+    
+    .container {
+        width: 86%;
+        padding: 40px 20px; 
+        border-radius: 40px; 
+    }
+    
+    .logo-inside {
+        margin-top: -20px; 
+        margin-bottom: 10px;
+    }
+    
+    .app-logo-small {
+        max-width: 110px; 
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 20px; 
+        margin-top: 10px;
+    }
+    
+    button {
+        width: 80%; 
+        margin-top: 25px;
+    }
+    
+    input[type="number"] {
+        width: 100%; 
+        max-width: 150px;
+    }
+}

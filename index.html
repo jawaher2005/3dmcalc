@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة تكلفة الطباعة ثلاثية الأبعاد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo-inside">
+        <img src="unnamed.jpg" alt="الشعار" class="app-logo-small">
+    </div>
+
+    <h1>حاسبة تكلفة الطباعة الدقيقة</h1>
+    <p class="subtitle"></p>
+    
+    <div class="form-group">
+        <label><strong>اختر ملف الـ G-code:</strong></label>
+        <input type="file" id="file" accept=".gcode">
+    </div>
+
+    <button onclick="calc()">احسب التكلفة والوزن</button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
